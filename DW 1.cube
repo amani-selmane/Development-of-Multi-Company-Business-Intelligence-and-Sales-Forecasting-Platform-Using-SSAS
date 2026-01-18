@@ -1,0 +1,2054 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="4300f794-9407-4edd-a3ff-cb9163fc43eb" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>DW 1</ID>
+  <Name>DW 1</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="26" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-4980" scrolltop="2528" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="65" x="17526" y="16298" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="fait_achat" left="84" top="16706" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="5376" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00000015000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_fait_achat" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Vendor" left="20" top="24106" logicalid="2" controlid="2" masterid="0" hint1="0" hint2="0" width="5440" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00004015000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Vendor" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="fait_vente" left="15679" top="17966" logicalid="3" controlid="3" masterid="0" hint1="0" hint2="0" width="5376" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00000015000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_fait_vente" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Customer" left="19149" top="25744" logicalid="4" controlid="4" masterid="0" hint1="0" hint2="0" width="4720" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00007012000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Customer" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Item_Category" left="8961" top="14266" logicalid="5" controlid="5" masterid="0" hint1="0" hint2="0" width="4318" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000de10000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Item_Category" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Value_Entry" left="9419" top="29066" logicalid="6" controlid="6" masterid="0" hint1="0" hint2="0" width="5376" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00000015000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Value_Entry" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Item_Ledgure_Entry" left="7860" top="21666" logicalid="7" controlid="7" masterid="0" hint1="0" hint2="0" width="5419" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00002b15000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Item_Ledgure_Entry" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Item" left="11738" top="6866" logicalid="8" controlid="8" masterid="0" hint1="0" hint2="0" width="5884" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000fc16000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Item" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Location" left="20250" top="11332" logicalid="9" controlid="9" masterid="0" hint1="0" hint2="0" width="4974" height="4466" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00006e13000072110000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Location" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Date" left="22947" top="34057" logicalid="10" controlid="10" masterid="0" hint1="0" hint2="0" width="3000" height="1947" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b00009b070000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Date" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5160" top="18906" logicalid="11" controlid="11" masterid="0" hint1="0" hint2="0" width="3000" height="5660" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactAchat_ItemLedgure]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="7" destid="1" sourceattachpoint="26" destattachpoint="27" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="7860" y="24166" />
+              <point x="6660" y="24166" />
+              <point x="6660" y="19206" />
+              <point x="5460" y="19206" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5160" top="20006" logicalid="12" controlid="12" masterid="0" hint1="0" hint2="0" width="18087" height="15424" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactAchat_Date]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="10" destid="1" sourceattachpoint="12" destattachpoint="31" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="22947" y="35030" />
+              <point x="14204" y="35030" />
+              <point x="14204" y="20306" />
+              <point x="5460" y="20306" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5160" top="19456" logicalid="13" controlid="13" masterid="0" hint1="0" hint2="0" width="4559" height="12510" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactAchat_ValueEntry]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="6" destid="1" sourceattachpoint="26" destattachpoint="29" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="9419" y="31566" />
+              <point x="7440" y="31566" />
+              <point x="7440" y="19756" />
+              <point x="5460" y="19756" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5160" top="8967" logicalid="14" controlid="14" masterid="0" hint1="0" hint2="0" width="6878" height="9439" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactAchat_Item]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="8" destid="1" sourceattachpoint="30" destattachpoint="23" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="11738" y="9366" />
+              <point x="8599" y="9366" />
+              <point x="8599" y="18106" />
+              <point x="5460" y="18106" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5160" top="13166" logicalid="15" controlid="15" masterid="0" hint1="0" hint2="0" width="15390" height="4690" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactAchat_Location]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="9" destid="1" sourceattachpoint="24" destattachpoint="21" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="20250" y="13565" />
+              <point x="12855" y="13565" />
+              <point x="12855" y="17556" />
+              <point x="5460" y="17556" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5160" top="16367" logicalid="16" controlid="16" masterid="0" hint1="0" hint2="0" width="4101" height="2589" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactAchat_ItemCat]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="1" sourceattachpoint="22" destattachpoint="25" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="8961" y="16766" />
+              <point x="7211" y="16766" />
+              <point x="7211" y="18656" />
+              <point x="5460" y="18656" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="2341" top="21406" logicalid="17" controlid="17" masterid="0" hint1="0" hint2="0" width="799" height="3200" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactAchat_Vendor]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="1" sourceattachpoint="8" destattachpoint="9" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="2740" y="24106" />
+              <point x="2740" y="22906" />
+              <point x="2772" y="22906" />
+              <point x="2772" y="21706" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="12979" top="20716" logicalid="18" controlid="18" masterid="0" hint1="0" hint2="0" width="3000" height="3850" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactVente_ItemLedgure]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="7" destid="3" sourceattachpoint="27" destattachpoint="28" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="13279" y="24166" />
+              <point x="14479" y="24166" />
+              <point x="14479" y="21016" />
+              <point x="15679" y="21016" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="14281" top="11367" logicalid="19" controlid="19" masterid="0" hint1="0" hint2="0" width="3286" height="6899" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactVente_Item]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="8" destid="3" sourceattachpoint="11" destattachpoint="4" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="14680" y="11866" />
+              <point x="14680" y="14916" />
+              <point x="17267" y="14916" />
+              <point x="17267" y="17966" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="20138" top="15299" logicalid="20" controlid="20" masterid="0" hint1="0" hint2="0" width="799" height="2967" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactVente_Location]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="9" destid="3" sourceattachpoint="1" destattachpoint="16" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="20537" y="15798" />
+              <point x="20537" y="16882" />
+              <point x="20567" y="16882" />
+              <point x="20567" y="17966" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="19717" top="22666" logicalid="21" controlid="21" masterid="0" hint1="0" hint2="0" width="6230" height="11891" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactVente_Date]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="10" destid="3" sourceattachpoint="8" destattachpoint="15" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="25547" y="34057" />
+              <point x="25547" y="28512" />
+              <point x="20017" y="28512" />
+              <point x="20017" y="22966" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="12979" top="16367" logicalid="22" controlid="22" masterid="0" hint1="0" hint2="0" width="3000" height="3299" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactVente_ItemCat]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="3" sourceattachpoint="23" destattachpoint="22" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="13279" y="16766" />
+              <point x="14479" y="16766" />
+              <point x="14479" y="19366" />
+              <point x="15679" y="19366" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="11708" top="22666" logicalid="23" controlid="23" masterid="0" hint1="0" hint2="0" width="5309" height="6900" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FactVente_ValueEntry]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="6" destid="3" sourceattachpoint="8" destattachpoint="3" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="12107" y="29066" />
+              <point x="12107" y="26016" />
+              <point x="16717" y="26016" />
+              <point x="16717" y="22966" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="18067" top="22666" logicalid="24" controlid="24" masterid="0" hint1="0" hint2="0" width="1382" height="3778" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FaitVente_Customer]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="3" sourceattachpoint="18" destattachpoint="9" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="19149" y="26044" />
+              <point x="18749" y="26044" />
+              <point x="18749" y="23366" />
+              <point x="18367" y="23366" />
+              <point x="18367" y="22966" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Text.080.1" left="28678" top="18854" logicalid="25" controlid="25" masterid="0" hint1="0" hint2="0" width="6000" height="1500" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="1" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="0002000070170000dc0500000300640000000500008008000080000000003a00010000009001d0780200065461686f6d610100730000000000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj />
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-4980</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>2528</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>6866</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>65</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="32bceaf4-08c6-4dad-88fd-e4aaacdce451">
+      <ID>Dim_Item Ledgure Entry</ID>
+      <Name>Dim_Item Ledgure Entry</Name>
+      <DimensionID>Dim_Item Ledgure Entry</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="7282c28f-98e6-41af-b880-579da32a1b62">
+          <AttributeID>Pk Itemledgure</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a069fb69-20b3-4bb7-8725-835323574e45">
+          <AttributeID>Description</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="aabaded5-bdb2-4e62-af39-14e04c2317d2">
+      <ID>Dim_Item</ID>
+      <Name>Dim_Item</Name>
+      <DimensionID>Dim_Item</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="1b7be957-e950-4aa6-90e7-f57636314479">
+          <AttributeID>Pk Item</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b869c9cf-aedd-4beb-9a72-4d8c45813f34">
+          <AttributeID>Description</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="d26233f9-d411-4086-988a-ffeea577a1bb">
+      <ID>Dim_Date</ID>
+      <Name>Dim_Date</Name>
+      <DimensionID>Dim_Date</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="619c5f47-2fee-471c-a48e-4a6fac3d0e7b">
+          <AttributeID>Pk Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e6b52135-7d3c-49b1-91d8-7c76cbbed308">
+          <AttributeID>Posting Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="72619e11-b844-42fe-8984-0bbe6d058b39">
+          <AttributeID>Pk Date Real</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="ce373545-e45d-4a56-9b07-394f06d796b2">
+          <HierarchyID>Hiérarchie 1</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="fd55d764-7985-4855-b5b6-267ab1d4be81">
+      <ID>Dim_Item Category</ID>
+      <Name>Dim_Item Category</Name>
+      <DimensionID>Dim_Item Category</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="b98a3339-1c77-41c3-9c9a-c1746f135b42">
+          <AttributeID>Pk Item Cat</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="f029ecc4-7e86-47ab-9bb9-dfc01f236c02">
+          <AttributeID>Description</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="7b341885-84a9-4d53-a349-78e1a0b56f12">
+          <AttributeID>Parent Category</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="76db9887-58fc-4f27-a3c7-715d67cf5895">
+          <HierarchyID>Hiérarchie</HierarchyID>
+        </Hierarchy>
+        <Hierarchy dwd:design-time-name="f498df8b-5379-49dd-a4bc-ba8c29e7bf6b">
+          <HierarchyID>Hiérarchie 1</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="5224906e-eea5-4326-bd66-e0e6fdeec3a2">
+      <ID>Dim_Value Entry</ID>
+      <Name>Dim_Value Entry</Name>
+      <DimensionID>Dim_Value Entry</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="31b794da-6198-4b32-a937-443fe96c1aa5">
+          <AttributeID>Pk Valuentry</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="540f21ce-1d0e-42c7-a7f5-5e78aefd948d">
+          <AttributeID>Description</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="87b168d8-d8d9-43a9-96eb-306ee317fbc3">
+      <ID>Dim_Vendor</ID>
+      <Name>Dim_Vendor</Name>
+      <DimensionID>Dim_Vendor</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="09a4a1e7-bf8d-4dbd-923a-73ceac33d7a2">
+          <AttributeID>Pk Vendor</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="921151d1-2c87-4fa4-919c-e41643107639">
+          <AttributeID>Name</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="31dda38d-b46d-4399-b755-678828b257af">
+      <ID>Dim_Customer</ID>
+      <Name>Dim_Customer</Name>
+      <DimensionID>Dim_Customer</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="ee39afcf-56e9-4b4b-9bfa-9743fcaf7985">
+          <AttributeID>Pk Customer</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="aacda1c7-fca6-4807-9eaf-031489c66df1">
+          <AttributeID>Name</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="4d46d14b-e0d3-46ef-99c2-9613b1f13022">
+      <ID>Dim_Location</ID>
+      <Name>Dim_Location</Name>
+      <DimensionID>Dim_Location</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="0a6f7c7d-b1c4-4e07-86fe-3be92554cd6d">
+          <AttributeID>Pk Location</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c8f85034-0abc-4f80-ac06-231bc21f6a9b">
+          <AttributeID>Code</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+  </Dimensions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="b8d4d64b-6b74-4da0-bb7c-0ae0f56770e7">
+      <ID>Fait Vente</ID>
+      <Name>Fait Vente</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="0e0a42e4-03d3-4505-80bf-ba0570f2e386">
+          <ID>Entry No - Fait Vente</ID>
+          <Name>Entry No - Fait Vente</Name>
+          <Source dwd:design-time-name="dd4e206d-f96e-410e-a8ee-5bba56c368dc">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="393501c2-b358-423e-b045-e4eab2c4a121">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Entry_x0020_No_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="85bc9b3c-4851-4a68-b3c0-9fbfac051fb0">
+          <ID>Item Ledger Entry No - Fait Vente</ID>
+          <Name>Item Ledger Entry No - Fait Vente</Name>
+          <Source dwd:design-time-name="c9464cbe-ca1e-42cb-bb18-51d4c260bad8">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="4963c53a-6e7f-4aea-b7c2-0d51184b4e0f">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Item_x0020_Ledger_x0020_Entry_x0020_No_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="a20bd0f5-6576-40e7-8856-78da80dfcc20">
+          <ID>Type - Fait Vente</ID>
+          <Name>Type - Fait Vente</Name>
+          <Source dwd:design-time-name="ca003a6b-f155-47b5-abc1-17fb89eaab3b">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="a1cc9425-5102-4ba6-b904-6cb931c91eb6">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Type</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="915ee218-c515-4253-8ba7-bfa12706e753">
+          <ID>Item Ledger Entry Type - Fait Vente</ID>
+          <Name>Item Ledger Entry Type - Fait Vente</Name>
+          <Source dwd:design-time-name="9d0b1395-3a08-4f9c-a3f6-f054344f0694">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="a57d84e6-97b3-42a7-9192-dfbefe11c40f">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Item_x0020_Ledger_x0020_Entry_x0020_Type</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="617d446f-7a81-43ae-abd4-f5538d047ce0">
+          <ID>Valued Quantity - Fait Vente</ID>
+          <Name>Valued Quantity - Fait Vente</Name>
+          <Source dwd:design-time-name="d17fcfb1-ed61-488c-b946-5ae3c76894c8">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="eb49a848-8430-47f7-84c6-810ca1fcd567">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Valued_x0020_Quantity</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="1cbda072-76ab-4b26-84e4-bd204c3ec4df">
+          <ID>Item Ledger Entry Quantity - Fait Vente</ID>
+          <Name>Item Ledger Entry Quantity - Fait Vente</Name>
+          <Source dwd:design-time-name="71c574b7-5461-4d08-85c3-246c0e7bf481">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="cc30ea11-bee3-41ed-b188-154358fce111">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Item_x0020_Ledger_x0020_Entry_x0020_Quantity</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="08ba6557-8611-433f-83c9-4292ad341a3c">
+          <ID>Invoiced Quantity - Fait Vente</ID>
+          <Name>Invoiced Quantity - Fait Vente</Name>
+          <Source dwd:design-time-name="9f32e396-ade2-4644-8341-a81d688e0938">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="757ccedb-ec1f-4987-bec1-900e688f9434">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Invoiced_x0020_Quantity</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="a08bde80-909f-48d8-8a5e-1a49efb4c267">
+          <ID>Cost Per Unit - Fait Vente</ID>
+          <Name>Cost Per Unit - Fait Vente</Name>
+          <Source dwd:design-time-name="40212b20-e724-4792-ad7a-fa6175f49e7e">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="c9cee9dc-1f00-412c-8f4b-9cbc421ebb9c">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Cost_x0020_per_x0020_Unit</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="512cf965-abbb-42c0-905a-28df6c6499c4">
+          <ID>Sales Amount  Actual - Fait Vente</ID>
+          <Name>Sales Amount  Actual - Fait Vente</Name>
+          <Source dwd:design-time-name="83b1aae2-4ca6-4bc2-b6dc-b1996299307e">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="2b21d483-5397-44c7-83af-85b5dc7b9ec8">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Sales_x0020_Amount_x0020__x0028_Actual_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="6c5bf1d5-216e-4009-929b-d4d9ccfecad0">
+          <ID>Discount Amount - Fait Vente</ID>
+          <Name>Discount Amount - Fait Vente</Name>
+          <Source dwd:design-time-name="b7573386-d114-4d4a-996c-39689fcdeec0">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="6ffb27e3-cef0-452c-8470-1f196d38c698">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Discount_x0020_Amount</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="be4febbd-c859-42bd-ac5a-054d7f290647">
+          <ID>Instance - Fait Vente</ID>
+          <Name>Instance - Fait Vente</Name>
+          <Source dwd:design-time-name="aec0b02c-9b07-4cc0-bd1d-8ddc827ba3d4">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="b1fa3268-3ff7-4f75-98cb-0725a5febd1c">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Instance</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="c99b0a83-64fe-48c2-b968-1c980796a165">
+          <ID>Sales Amt_ Incl_ VAT  Actual - Fait Vente</ID>
+          <Name>Sales Amt_ Incl_ VAT  Actual - Fait Vente</Name>
+          <Source dwd:design-time-name="3f25f242-7903-4c22-8d81-7b6020a8015b">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="2ef1e83a-0842-4232-846a-88c1f814745a">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Sales_x0020_Amt__x0020_Incl__x0020_VAT_x0020__x0028_Actual_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="5afc2ce6-5b80-48b5-acca-b0f0dd2accc3">
+          <ID>Sales Amt_ Incl_ VAT  Exptd - Fait Vente</ID>
+          <Name>Sales Amt_ Incl_ VAT  Exptd - Fait Vente</Name>
+          <Source dwd:design-time-name="14ada378-0264-48a8-a649-af95c0b516a3">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="0518c75a-084e-4bbd-b8bf-0888a7bb7874">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Sales_x0020_Amt__x0020_Incl__x0020_VAT_x0020__x0028_Exptd_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="72d92fed-51fd-4754-bd75-330f2c3836ab">
+          <ID>Purch_ Amt_ Incl_ VAT  Actual - Fait Vente</ID>
+          <Name>Purch_ Amt_ Incl_ VAT  Actual - Fait Vente</Name>
+          <Source dwd:design-time-name="8ca32ce5-2edd-42f6-8732-f6b7303b6fd8">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="dc7cb54f-5dde-4356-9614-4ccaccf31cfa">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Purch__x0020_Amt__x0020_Incl__x0020_VAT_x0020__x0028_Actual_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="f261199b-8215-4959-8512-c326097b3a6b">
+          <ID>Purch_ Amt_ Incl_ VAT  Exptd - Fait Vente</ID>
+          <Name>Purch_ Amt_ Incl_ VAT  Exptd - Fait Vente</Name>
+          <Source dwd:design-time-name="c61a751a-22e7-4af3-b013-131986373d42">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="dd47b99d-cf8b-46bb-b09d-0434ba5e47f3">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Purch__x0020_Amt__x0020_Incl__x0020_VAT_x0020__x0028_Exptd_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="01e7999a-8448-49b4-b378-4be041408ec8">
+          <ID>Applies-to Entry - Fait Vente</ID>
+          <Name>Applies-to Entry - Fait Vente</Name>
+          <Source dwd:design-time-name="fbae96a9-8e61-4de4-a68a-2d41ff489bf3">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="b1465f1d-95ef-4d6b-be2c-f1d4f1584a93">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Applies-to_x0020_Entry</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="5e916fd2-e984-48e4-bd8c-02aa54ea4950">
+          <ID>Source Type - Fait Vente</ID>
+          <Name>Source Type - Fait Vente</Name>
+          <Source dwd:design-time-name="d5b7ad51-7991-4cbb-a91d-f52ec2469ef7">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="7aaa9bf7-ccb2-4eb0-99b2-233a1d7021e7">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Source_x0020_Type</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="e6d01a73-c962-4b38-a147-022d5458727d">
+          <ID>Cost Amount  Actual - Fait Vente</ID>
+          <Name>Cost Amount  Actual - Fait Vente</Name>
+          <Source dwd:design-time-name="bd0060a6-5c62-4402-9f1e-055f3bedbf35">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="cb12fa9c-00a0-4951-af3c-7a0be1eb73db">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Cost_x0020_Amount_x0020__x0028_Actual_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="36d6f629-b497-45d9-a4af-beae3d4dac6d">
+          <ID>Cost Posted To G L - Fait Vente</ID>
+          <Name>Cost Posted To G L - Fait Vente</Name>
+          <Source dwd:design-time-name="b1fac238-668b-4b6a-9d0c-3f9472bb927a">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="15938f06-01e8-4534-b0d2-bb016463795b">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Cost_x0020_Posted_x0020_to_x0020_G_L</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="19f6c581-a3de-4495-9924-827d8fdbab46">
+          <ID>Drop Shipment - Fait Vente</ID>
+          <Name>Drop Shipment - Fait Vente</Name>
+          <Source dwd:design-time-name="7899aeae-c454-4a61-b23e-8296579c8970">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="2f5b1d97-072d-4cfb-9d07-548fe2e33453">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Drop_x0020_Shipment</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="7e80435e-aaf3-4d0e-ba11-7574ce3106d4">
+          <ID>Cost Amount  Actual ACY - Fait Vente</ID>
+          <Name>Cost Amount  Actual ACY - Fait Vente</Name>
+          <Source dwd:design-time-name="394ff968-e962-4ea7-8a5d-b386ff059bbd">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="ab0a87ce-93bd-4faf-bdd1-7abd5f161022">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Cost_x0020_Amount_x0020__x0028_Actual_x0029__x0020__x0028_ACY_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="a9531235-12ca-4b99-97bc-4376ed28cd11">
+          <ID>Cost Posted To G L ACY - Fait Vente</ID>
+          <Name>Cost Posted To G L ACY - Fait Vente</Name>
+          <Source dwd:design-time-name="9bc690a5-69e9-4ef1-b35f-e25c6393a93d">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="c25912c4-37cb-4859-a68b-725223702580">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Cost_x0020_Posted_x0020_to_x0020_G_L_x0020__x0028_ACY_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="090eb9d2-a0e9-461a-a5ba-7a18960c51af">
+          <ID>Cost Per Unit ACY - Fait Vente</ID>
+          <Name>Cost Per Unit ACY - Fait Vente</Name>
+          <Source dwd:design-time-name="cfb6e6c6-1a3e-44a5-9963-d2c1f8f682f7">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="e698a9bb-f860-468e-bf82-601084e1f536">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Cost_x0020_per_x0020_Unit_x0020__x0028_ACY_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="8c44cbaa-27a4-4314-9a17-19e6ac48604a">
+          <ID>Document Type - Fait Vente</ID>
+          <Name>Document Type - Fait Vente</Name>
+          <Source dwd:design-time-name="fff8ad4d-e3ee-4ede-904d-994c658badf2">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="f5b8707b-4845-45d0-847c-bd731eb37edb">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Document_x0020_Type</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="759de089-0673-48e4-818e-4e4561b93c6a">
+          <ID>Document Line No - Fait Vente</ID>
+          <Name>Document Line No - Fait Vente</Name>
+          <Source dwd:design-time-name="126ef74c-11d6-47fb-bd01-2fe7b92f26c5">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="92877f01-6ddd-45a9-a748-3fdf54767792">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Document_x0020_Line_x0020_No_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="9d6a3683-abb2-4020-a0ac-caaaabf856f4">
+          <ID>Order Type - Fait Vente</ID>
+          <Name>Order Type - Fait Vente</Name>
+          <Source dwd:design-time-name="cf791fba-13cf-45a5-9111-9ccb2286d1d1">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="51ebbf9a-53ee-4b80-b39c-b85a093b2fec">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Order_x0020_Type</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="7c79c188-cdb9-45e3-a93b-62a3fb08eb52">
+          <ID>Order Line No - Fait Vente</ID>
+          <Name>Order Line No - Fait Vente</Name>
+          <Source dwd:design-time-name="4d9678fa-fcad-4a6c-b9c9-82f0dade7aab">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="afcf6d83-937d-47b2-8ab0-025fbfbbcbe9">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Order_x0020_Line_x0020_No_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="af587bcb-5d3c-4426-84a4-bf05054e007b">
+          <ID>Expected Cost - Fait Vente</ID>
+          <Name>Expected Cost - Fait Vente</Name>
+          <Source dwd:design-time-name="b5431ee9-47d0-42ee-8875-f348c7fb932e">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="ab6c2cdf-c299-429e-86c1-2fbe906839d1">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Expected_x0020_Cost</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="c5247ce1-26cd-406e-bedd-ed59e695384e">
+          <ID>Valued By Average Cost - Fait Vente</ID>
+          <Name>Valued By Average Cost - Fait Vente</Name>
+          <Source dwd:design-time-name="a42c9548-62f2-49f4-9fb6-d943dc3c42c6">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="8871c284-f95a-4967-9e5c-fcf59f5ce9d8">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Valued_x0020_By_x0020_Average_x0020_Cost</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="15e0ab39-f259-48f5-a4dd-88e76cc40045">
+          <ID>Partial Revaluation - Fait Vente</ID>
+          <Name>Partial Revaluation - Fait Vente</Name>
+          <Source dwd:design-time-name="0f949f69-ae56-4d07-91a5-46f2df06d13b">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="b6169cd4-b9ee-4b3a-bcd2-5e788a61a16e">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Partial_x0020_Revaluation</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="c8c70b53-862f-4553-92a1-2471df635bbd">
+          <ID>Inventoriable - Fait Vente</ID>
+          <Name>Inventoriable - Fait Vente</Name>
+          <Source dwd:design-time-name="d44f6a17-e39e-4aef-b5d9-b0daac55d8d8">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="f70fa605-ae0a-4d06-a5f0-42ea68a30127">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Inventoriable</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="664b600a-64c6-4dea-aaf6-f84226af8ed3">
+          <ID>Entry Type - Fait Vente</ID>
+          <Name>Entry Type - Fait Vente</Name>
+          <Source dwd:design-time-name="768e6342-f016-4f10-a4af-0e5b04899857">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="a0aaa1cf-c4df-47f1-8efb-832c74147750">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Entry_x0020_Type</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="e5f34943-345b-4e45-9ba4-7c4aecb9e8d9">
+          <ID>Variance Type - Fait Vente</ID>
+          <Name>Variance Type - Fait Vente</Name>
+          <Source dwd:design-time-name="6f4a3c36-912a-4aaa-9b7c-fd0125bbb2d4">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="9ad71305-eb32-46a4-a514-6cc62ad2cb33">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Variance_x0020_Type</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="4c305e94-accb-4ecb-a430-ffefe2e64ca5">
+          <ID>Purchase Amount  Actual - Fait Vente</ID>
+          <Name>Purchase Amount  Actual - Fait Vente</Name>
+          <Source dwd:design-time-name="13613767-a2f7-47fa-8805-dede7200212c">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="d289346b-8186-4635-8aa7-2d756c9202af">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Purchase_x0020_Amount_x0020__x0028_Actual_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="7bc0b91a-5b21-4cdb-aa24-04de56103872">
+          <ID>Sales Amount  Expected - Fait Vente</ID>
+          <Name>Sales Amount  Expected - Fait Vente</Name>
+          <Source dwd:design-time-name="9dee05bf-d242-4529-90f6-9674ede9ebf6">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="f0754cc1-f45d-4e6a-915b-810ae2db7c01">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Sales_x0020_Amount_x0020__x0028_Expected_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="7436568c-1277-4ce0-a5c3-0296e4215cf7">
+          <ID>Purchase Amount  Expected - Fait Vente</ID>
+          <Name>Purchase Amount  Expected - Fait Vente</Name>
+          <Source dwd:design-time-name="f982fba9-3c82-4188-a223-1464f7a3635d">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="5f08d5e3-7ae2-4d41-b3ec-bef627b353cb">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Purchase_x0020_Amount_x0020__x0028_Expected_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="1e70f0d3-0140-440b-b160-a0929d3e8d5d">
+          <ID>Cost Amount  Expected - Fait Vente</ID>
+          <Name>Cost Amount  Expected - Fait Vente</Name>
+          <Source dwd:design-time-name="c446864a-3797-46dd-8072-0b823ad05bec">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="39e079c0-0fd2-46a8-b641-98cf5ffa8262">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Cost_x0020_Amount_x0020__x0028_Expected_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="b3b72025-3eea-471b-8790-d1fb34ae967e">
+          <ID>Cost Amount  Expected ACY - Fait Vente</ID>
+          <Name>Cost Amount  Expected ACY - Fait Vente</Name>
+          <Source dwd:design-time-name="4e6f9a8f-5ba6-4d8e-8adc-07c75d0e095c">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="65783a73-b843-49de-a267-ef97c579986f">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Cost_x0020_Amount_x0020__x0028_Expected_x0029__x0020__x0028_ACY_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="f4ef1ee6-80d4-47da-8425-4abf25e78ebe">
+          <ID>Cost Amount  Non- Invtbl_ - Fait Vente</ID>
+          <Name>Cost Amount  Non- Invtbl_ - Fait Vente</Name>
+          <Source dwd:design-time-name="ac07ee1c-1df2-4c31-aede-74a8dbe5b3a5">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="ea38b7fc-d535-4bab-86eb-b20bb13ebb65">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Cost_x0020_Amount_x0020__x0028_Non-Invtbl__x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="b63dc656-d52d-47c4-9bdc-cf9a814ea3ed">
+          <ID>Cost Amount  Non- Invtbl_ACY - Fait Vente</ID>
+          <Name>Cost Amount  Non- Invtbl_ACY - Fait Vente</Name>
+          <Source dwd:design-time-name="ff653cd3-c048-4c22-b875-6d1af0821702">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="52b190ed-9bd0-4b8e-a736-5e16f8fd2e2b">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Cost_x0020_Amount_x0020__x0028_Non-Invtbl__x0029__x0028_ACY_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="bfd043d4-17fd-4f0d-8df4-ae367dcc822f">
+          <ID>Expected Cost Posted To G L - Fait Vente</ID>
+          <Name>Expected Cost Posted To G L - Fait Vente</Name>
+          <Source dwd:design-time-name="b6aa90cd-adf0-41d9-85f7-54f41b220862">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="2f7d3cad-4fca-445e-a4a1-07bd8876645d">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Expected_x0020_Cost_x0020_Posted_x0020_to_x0020_G_L</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="6a66dd2e-fb2b-40c7-b3c6-af2730c759e8">
+          <ID>Exp_ Cost Posted To G L ACY - Fait Vente</ID>
+          <Name>Exp_ Cost Posted To G L ACY - Fait Vente</Name>
+          <Source dwd:design-time-name="03daf7b5-d2ae-4e82-a04b-06e3bb9e1e34">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="6dc83746-a55a-4edd-9f20-6adf137cce6a">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Exp__x0020_Cost_x0020_Posted_x0020_to_x0020_G_L_x0020__x0028_ACY_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="1524e81c-ba92-4e5d-a34f-8b01ed6cdb16">
+          <ID>Dimension Set ID - Fait Vente</ID>
+          <Name>Dimension Set ID - Fait Vente</Name>
+          <Source dwd:design-time-name="c185b9a8-8429-42a1-8dcd-4d93a24ae4a8">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="d6382eb9-bbad-4b42-a428-62a1a5119598">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Dimension_x0020_Set_x0020_ID</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="109eca18-2c7b-412f-afb6-678a4672498f">
+          <ID>Job Ledger Entry No - Fait Vente</ID>
+          <Name>Job Ledger Entry No - Fait Vente</Name>
+          <Source dwd:design-time-name="1ab5bc32-50b4-4dc1-aeca-25966958876e">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="cc144146-cdff-4342-a748-87eddc1eae64">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Job_x0020_Ledger_x0020_Entry_x0020_No_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="64c179f4-0e4b-48cd-b57d-b1689430cd00">
+          <ID>Adjustment - Fait Vente</ID>
+          <Name>Adjustment - Fait Vente</Name>
+          <Source dwd:design-time-name="642f3291-6db5-4913-9907-452ae883e06f">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="73d4f8c7-6288-4762-83a5-a64a2d8059d0">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Adjustment</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="955d5979-69de-4df8-b0f9-aabf731513c8">
+          <ID>Average Cost Exception - Fait Vente</ID>
+          <Name>Average Cost Exception - Fait Vente</Name>
+          <Source dwd:design-time-name="4343acb5-7630-471f-9f2b-bef8c35afbff">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="76f7ad02-0bd1-444e-adbf-77ffb147f24b">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Average_x0020_Cost_x0020_Exception</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="066b49d7-4231-4e42-a27a-254bf7fcd9ac">
+          <ID>Capacity Ledger Entry No - Fait Vente</ID>
+          <Name>Capacity Ledger Entry No - Fait Vente</Name>
+          <Source dwd:design-time-name="2aa575c3-aadb-4de4-ab87-77b719376c12">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="1055abc5-28ac-4bfa-947d-d2d2200d12b6">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Capacity_x0020_Ledger_x0020_Entry_x0020_No_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="c2bad543-cab5-4795-857a-304393d2111d">
+          <ID>Production Type - Fait Vente</ID>
+          <Name>Production Type - Fait Vente</Name>
+          <Source dwd:design-time-name="f52994ad-9252-4b92-b19f-aab8a714f16c">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="16f69419-c3ef-484b-8f0d-ee4837ed8dc9">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Production_x0020_Type</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="6b202638-1bb7-4204-a84f-4f89dbe66b9d">
+          <ID>Quantity - Fait Vente</ID>
+          <Name>Quantity - Fait Vente</Name>
+          <Source dwd:design-time-name="70926531-9ad3-4896-8759-f4f29813c9a7">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="07f1f566-e06f-4d65-b864-b29f36c9a3c9">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Quantity</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="51d05385-ec85-44de-945b-3f56987f81a8">
+          <ID>Fait Vente Nombre</ID>
+          <Name>Fait Vente Nombre</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="e94af37b-fef9-477e-971e-b4c2f5987d4c">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="01496988-04e5-48e0-bea1-07eb013f5401">
+              <TableID>dbo_fait_vente</TableID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="1e4fede9-f74c-4f1e-8549-316c1239fd8e">
+          <ID>Sales Amount  Actual - Fait Vente 1</ID>
+          <Name>Sales Amount</Name>
+          <Source dwd:design-time-name="ecfde421-292c-4526-86b8-9ea0dd72d7a1">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="e14de20d-efe6-425f-9836-9133748e497d">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Sales_x0020_Amount_x0020__x0028_Actual_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="0292d0d3-994b-45b5-81ab-6a6b2aad6f85">
+          <ID>Item Ledger Entry Quantity - Fait Vente 1</ID>
+          <Name>Sales Quantity</Name>
+          <Source dwd:design-time-name="bd93ad61-2ee9-4405-a2f3-d1d6b579bcbc">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="c32565a0-c0d7-4681-a1b7-28d0ce24f32b">
+              <TableID>dbo_fait_vente</TableID>
+              <ColumnID>Item_x0020_Ledger_x0020_Entry_x0020_Quantity</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="51bf1cdc-521c-4bad-975b-1f931e116c46">
+          <CubeDimensionID>Dim_Item Ledgure Entry</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="87ea4b3a-a427-4ac1-81f0-fc81eec4b23f">
+              <AttributeID>Pk Itemledgure</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="749d6b13-2985-43f4-a483-b338626936e6">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="36111cc3-f812-4e66-843d-ce18320cb75f">
+                    <TableID>dbo_fait_vente</TableID>
+                    <ColumnID>pk_itemledgure</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="c1f34445-26bf-40a5-b953-94dd00f04bff">
+          <CubeDimensionID>Dim_Item</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="16af22f6-a319-455e-a838-fb6d541dd092">
+              <AttributeID>Pk Item</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="8bc2e564-2f36-4504-9ffc-2396b50db32d">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="e8cd6138-4899-4851-bada-8709f98d7a21">
+                    <TableID>dbo_fait_vente</TableID>
+                    <ColumnID>pk_item</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="fb141028-275f-4861-bce2-ffec65088fd5">
+          <CubeDimensionID>Dim_Date</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="a9b8cf6d-11bc-4466-84a0-9aba482dedfb">
+              <AttributeID>Pk Date</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="bd461fab-81a3-4580-8de7-5b46175ffbf1">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="f8f76ff4-0f2f-4381-b2c4-567d2fd35b7d">
+                    <TableID>dbo_fait_vente</TableID>
+                    <ColumnID>pk_date</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="8656f288-9616-4a23-870c-63fe815e2fd1">
+          <CubeDimensionID>Dim_Item Category</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="bf2793de-5e4d-45c8-b84b-2161238f4744">
+              <AttributeID>Pk Item Cat</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="4d56a14f-0c47-4227-99d1-83edbd2c00d9">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="0b575240-6b81-4124-abfe-d447288a907c">
+                    <TableID>dbo_fait_vente</TableID>
+                    <ColumnID>pk_itemCat</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="3fdd25ab-8fd6-4104-9676-483d203c80e8">
+          <CubeDimensionID>Dim_Value Entry</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="482f6a74-876d-4725-8385-295c5879e0f1">
+              <AttributeID>Pk Valuentry</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="f532cea6-9480-4f8e-941f-461b99b08061">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="fbbf09cc-5d31-4906-881f-4b8fb80d3852">
+                    <TableID>dbo_fait_vente</TableID>
+                    <ColumnID>pk_valuentry</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="66baa3ca-9527-4248-9cf5-9a1f62bc2430">
+          <CubeDimensionID>Dim_Customer</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="0db8cd56-673f-4c51-b202-dc61050a26fb">
+              <AttributeID>Pk Customer</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="e171ede6-c637-42c2-876f-53794390aa4a">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="f7464220-221d-42ae-b153-36e82b98f355">
+                    <TableID>dbo_fait_vente</TableID>
+                    <ColumnID>pk_customer</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="6f099f9e-e9c5-4d33-80c2-b94941a2c05c">
+          <CubeDimensionID>Dim_Location</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="2d056224-4592-4949-8056-8b4120e5849a">
+              <AttributeID>Pk Location</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="5514cd43-7ca7-4ac3-af85-c72034764789">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="f23002d2-33ec-45b9-a409-f3138adaa1dd">
+                    <TableID>dbo_fait_vente</TableID>
+                    <ColumnID>pk_location</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="a0440f82-ee58-49ce-a080-fcc4a251fd6a">
+      <ID>Fait Achat</ID>
+      <Name>Fait Achat</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="154c1fee-4342-4294-96d0-a871d1ec0fd6">
+          <ID>Entry No - Fait Achat</ID>
+          <Name>Entry No - Fait Achat</Name>
+          <Source dwd:design-time-name="b7721ccd-8cec-4d5b-9b6d-914a63c372f5">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="84c5c1dc-926c-4d47-bc1b-f261517ea639">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Entry_x0020_No_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="e9a2f228-f0bc-42c5-a07b-1eee87238f38">
+          <ID>Item Ledger Entry No - Fait Achat</ID>
+          <Name>Item Ledger Entry No - Fait Achat</Name>
+          <Source dwd:design-time-name="bb0811c7-64a4-459d-8b48-18149f94bbe7">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="a0f85f2e-d420-4100-b6d3-efe897629c54">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Item_x0020_Ledger_x0020_Entry_x0020_No_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="6b8e261a-5221-43f2-bff3-066685807dbe">
+          <ID>Type - Fait Achat</ID>
+          <Name>Type - Fait Achat</Name>
+          <Source dwd:design-time-name="df429247-73fc-40a3-afbc-c722ad81a620">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="7e5b4c51-dbdc-4cbb-ad88-108ffc6d7a3a">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Type</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="ddda8db5-f0af-45c9-a8f3-501b50dce415">
+          <ID>Item Ledger Entry Type - Fait Achat</ID>
+          <Name>Item Ledger Entry Type - Fait Achat</Name>
+          <Source dwd:design-time-name="5ffdb903-c3a4-4703-a200-2bd0bbac33ca">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="a9252bb0-1e38-40b6-94f3-751f180a47e2">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Item_x0020_Ledger_x0020_Entry_x0020_Type</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="9ae567e5-7c22-4e2a-84e1-d06bb0cf2db4">
+          <ID>Valued Quantity - Fait Achat</ID>
+          <Name>Valued Quantity - Fait Achat</Name>
+          <Source dwd:design-time-name="e6e55af9-be7e-406e-8594-fcac8ee31c31">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="1f0de399-3b2f-4ad2-bd2e-a8f246ba545d">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Valued_x0020_Quantity</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="9153cf49-53ba-438f-8773-0501733e9497">
+          <ID>Item Ledger Entry Quantity - Fait Achat</ID>
+          <Name>Item Ledger Entry Quantity - Fait Achat</Name>
+          <Source dwd:design-time-name="fef4f713-d3f1-44b6-9026-99b2a5dee7ab">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="2c263c26-4746-4e63-9a08-15a0668e29c7">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Item_x0020_Ledger_x0020_Entry_x0020_Quantity</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="dd03e121-803b-4268-bcd6-04ff491e41ae">
+          <ID>Invoiced Quantity - Fait Achat</ID>
+          <Name>Invoiced Quantity - Fait Achat</Name>
+          <Source dwd:design-time-name="07d624c1-259b-450d-921a-a159c2f2fba6">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="2005ccac-fc52-4cb5-bb86-e57f1645b226">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Invoiced_x0020_Quantity</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="203a48d6-34e0-4a64-b280-bbd3c24c0f91">
+          <ID>Cost Per Unit - Fait Achat</ID>
+          <Name>Cost Per Unit - Fait Achat</Name>
+          <Source dwd:design-time-name="c3a79d96-bef0-4114-962e-107fecf636ba">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="ebf22ffc-4567-4718-a9fa-0ce06f1f8908">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Cost_x0020_per_x0020_Unit</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="f40a3051-1dcb-47c1-bd73-955d7bf59801">
+          <ID>Sales Amount  Actual - Fait Achat</ID>
+          <Name>Sales Amount  Actual - Fait Achat</Name>
+          <Source dwd:design-time-name="c9bcad6c-88b2-4575-8893-46414af9b83f">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="4ebbfac6-dc92-4792-8f1f-ed86b1d767e7">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Sales_x0020_Amount_x0020__x0028_Actual_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="c3d6e02b-d29d-4d20-8ec2-dceaf5fd1aa1">
+          <ID>Discount Amount - Fait Achat</ID>
+          <Name>Discount Amount - Fait Achat</Name>
+          <Source dwd:design-time-name="b6c16781-1a0b-41a3-96d0-f704f763b43e">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="6211fb4c-cd00-43af-a7ea-b46e6ae1f14e">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Discount_x0020_Amount</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="45ee57ed-1c73-4ddf-af06-ce895805a468">
+          <ID>Instance - Fait Achat</ID>
+          <Name>Instance - Fait Achat</Name>
+          <Source dwd:design-time-name="7b9237a5-ffa1-4c4b-b9a5-3d6ab4cdfcf7">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="8776a046-40a8-4ac8-a1b0-483667d990ff">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Instance</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="2402f56b-62d5-4ea6-870c-3b21edc1c802">
+          <ID>Sales Amt_ Incl_ VAT  Actual - Fait Achat</ID>
+          <Name>Sales Amt_ Incl_ VAT  Actual - Fait Achat</Name>
+          <Source dwd:design-time-name="d2682e08-43ae-4907-88d0-3114c0346806">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="baaae993-b50a-41c8-9321-a0d4ac8045a1">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Sales_x0020_Amt__x0020_Incl__x0020_VAT_x0020__x0028_Actual_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="a00cdf9c-9b98-4816-8f04-3a83e131fdb0">
+          <ID>Sales Amt_ Incl_ VAT  Exptd - Fait Achat</ID>
+          <Name>Sales Amt_ Incl_ VAT  Exptd - Fait Achat</Name>
+          <Source dwd:design-time-name="bbe382d3-3d76-4fc5-98ea-368250ba2c25">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="82cda1d8-e976-40ce-a2d4-94a82c6620e4">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Sales_x0020_Amt__x0020_Incl__x0020_VAT_x0020__x0028_Exptd_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="01da8c67-8529-4ce7-9445-e5d55fa9e3a8">
+          <ID>Purch_ Amt_ Incl_ VAT  Actual - Fait Achat</ID>
+          <Name>Purch_ Amt_ Incl_ VAT  Actual - Fait Achat</Name>
+          <Source dwd:design-time-name="0db13826-2582-43cf-825e-a3e171d290c5">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="5660dcdb-2bad-4acc-b0f6-3536fc58faa3">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Purch__x0020_Amt__x0020_Incl__x0020_VAT_x0020__x0028_Actual_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="5eb781fa-38cf-4387-835c-5407541041ef">
+          <ID>Purch_ Amt_ Incl_ VAT  Exptd - Fait Achat</ID>
+          <Name>Purch_ Amt_ Incl_ VAT  Exptd - Fait Achat</Name>
+          <Source dwd:design-time-name="27c6dea4-5374-4716-88e8-50e2852f5aa6">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="d9e48e57-0fce-41fa-bc31-a5a478c26998">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Purch__x0020_Amt__x0020_Incl__x0020_VAT_x0020__x0028_Exptd_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="c865e311-2bc0-4307-8ca3-c8b028009b5f">
+          <ID>Applies-to Entry - Fait Achat</ID>
+          <Name>Applies-to Entry - Fait Achat</Name>
+          <Source dwd:design-time-name="b83d53a2-3ddb-428a-af81-0471fa57dafc">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="446574be-acd8-4ccf-8777-40b293cc60b6">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Applies-to_x0020_Entry</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="cc8c197c-aa4b-46b2-8edd-af627c1f7e7a">
+          <ID>Source Type - Fait Achat</ID>
+          <Name>Source Type - Fait Achat</Name>
+          <Source dwd:design-time-name="c394c978-5ccb-4073-8b16-8df9a10f75ba">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="8dadefc0-6e13-4bce-900c-bc91307117c2">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Source_x0020_Type</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="ca5f3182-26a7-4e9d-95e8-5a5c0418de51">
+          <ID>Cost Amount  Actual - Fait Achat</ID>
+          <Name>Cost Amount  Actual - Fait Achat</Name>
+          <Source dwd:design-time-name="965e62b0-a35d-41f0-9f49-c48336016695">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="fca95aad-cdba-49b1-b687-9c1e7441c2fa">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Cost_x0020_Amount_x0020__x0028_Actual_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="f906c018-4b3a-4a10-82f9-fb2a4cc66263">
+          <ID>Cost Posted To G L - Fait Achat</ID>
+          <Name>Cost Posted To G L - Fait Achat</Name>
+          <Source dwd:design-time-name="3158674c-12b0-4489-bca7-a4b20b111e92">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="cf8257ab-dcf8-4f6f-9134-dff066a09cbb">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Cost_x0020_Posted_x0020_to_x0020_G_L</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="1c9799db-4438-4e85-a90e-aef4395cc4b4">
+          <ID>Drop Shipment - Fait Achat</ID>
+          <Name>Drop Shipment - Fait Achat</Name>
+          <Source dwd:design-time-name="726b1c30-f86a-406e-a42f-31650971ec68">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="1df6b4ef-d4ec-48c0-ac83-e7558346dc9d">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Drop_x0020_Shipment</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="6c8192af-9e33-47e8-8500-a364faf50a86">
+          <ID>Cost Amount  Actual ACY - Fait Achat</ID>
+          <Name>Cost Amount  Actual ACY - Fait Achat</Name>
+          <Source dwd:design-time-name="a934e505-eec8-4522-a850-8c5a64f18f33">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="f70e986a-8f89-4a6a-ae8e-d7489015f169">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Cost_x0020_Amount_x0020__x0028_Actual_x0029__x0020__x0028_ACY_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="d3e46cf7-8353-40d0-88ee-8ace96fe9edc">
+          <ID>Cost Posted To G L ACY - Fait Achat</ID>
+          <Name>Cost Posted To G L ACY - Fait Achat</Name>
+          <Source dwd:design-time-name="4fa26075-0ccf-4dfe-a706-503320e85502">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="25fb83b9-7cc6-4b10-9fe5-4d6269f1936b">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Cost_x0020_Posted_x0020_to_x0020_G_L_x0020__x0028_ACY_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="fae2cc9a-3e82-4a74-af47-7b9365f66390">
+          <ID>Cost Per Unit ACY - Fait Achat</ID>
+          <Name>Cost Per Unit ACY - Fait Achat</Name>
+          <Source dwd:design-time-name="7e8f1b53-adb2-4444-919f-6d73ade007b2">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="e1ee1def-066b-43c6-a19f-c50cd9fc9e51">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Cost_x0020_per_x0020_Unit_x0020__x0028_ACY_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="4a2ebc91-56f5-4b23-acc6-9e5b06947fe5">
+          <ID>Document Type - Fait Achat</ID>
+          <Name>Document Type - Fait Achat</Name>
+          <Source dwd:design-time-name="610793dd-53e5-49c3-9b6b-dd2e43a093cf">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="10cc80ea-12c4-4fd7-aa4f-4d2bd4b93722">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Document_x0020_Type</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="1352a272-83e9-4541-9533-7691a150e01d">
+          <ID>Document Line No - Fait Achat</ID>
+          <Name>Document Line No - Fait Achat</Name>
+          <Source dwd:design-time-name="a737232f-f6a1-4337-aacc-60a194bd3733">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="1b9ee1ed-178e-44fb-96fc-0f7e50e7c605">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Document_x0020_Line_x0020_No_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="a4b32afc-8097-4a3e-88b0-2a28d7d7684c">
+          <ID>Order Type - Fait Achat</ID>
+          <Name>Order Type - Fait Achat</Name>
+          <Source dwd:design-time-name="398cc87e-f9e4-436f-8983-cce52c7da22c">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="797a8ef0-38b6-48f5-8af6-6503fb165063">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Order_x0020_Type</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="2e873dcb-d660-4bd5-8276-ac3dbc4c394b">
+          <ID>Order Line No - Fait Achat</ID>
+          <Name>Order Line No - Fait Achat</Name>
+          <Source dwd:design-time-name="51242c52-c0d4-43bc-9d34-8c0e53248b9d">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="dcbbcf1a-8164-469c-9b68-3cda38b9409b">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Order_x0020_Line_x0020_No_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="fa5e8954-3676-4bbe-9593-be67a596f4b0">
+          <ID>Expected Cost - Fait Achat</ID>
+          <Name>Expected Cost - Fait Achat</Name>
+          <Source dwd:design-time-name="7ef5681e-6203-4973-94fa-9003a32e8bf2">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="848e4a3f-c74d-4b73-a138-f2bb52826a61">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Expected_x0020_Cost</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="4bf14346-57d2-4534-af48-e6e14f8f4589">
+          <ID>Valued By Average Cost - Fait Achat</ID>
+          <Name>Valued By Average Cost - Fait Achat</Name>
+          <Source dwd:design-time-name="10e33669-0d3f-4e8f-90d8-dfd1803933fa">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="74a248c7-2d13-4fbc-a493-72615b7d2e70">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Valued_x0020_By_x0020_Average_x0020_Cost</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="bba53fe3-2000-44ac-aab5-9d80dd4381d8">
+          <ID>Partial Revaluation - Fait Achat</ID>
+          <Name>Partial Revaluation - Fait Achat</Name>
+          <Source dwd:design-time-name="e2e42646-f624-42d2-8e40-2065f3350b55">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="7143a906-f403-49ef-999f-15c27d96663d">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Partial_x0020_Revaluation</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="4b552979-f3b9-4032-9c45-9ea17b2a210c">
+          <ID>Inventoriable - Fait Achat</ID>
+          <Name>Inventoriable - Fait Achat</Name>
+          <Source dwd:design-time-name="ac01838a-7b2e-40cf-ae36-71f0191aebad">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="6df4dfb1-5508-4b85-96eb-e5171a1ccf99">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Inventoriable</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="15289756-d787-43a7-9594-aa7cf434bc1c">
+          <ID>Entry Type - Fait Achat</ID>
+          <Name>Entry Type - Fait Achat</Name>
+          <Source dwd:design-time-name="7223e39b-fcbd-4ee9-b2ea-d075b3624e08">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="7d02fbe9-4709-4bae-bfff-6256ab54c6c9">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Entry_x0020_Type</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="afa44ff5-ebc5-494c-8a0a-b110996075a6">
+          <ID>Variance Type - Fait Achat</ID>
+          <Name>Variance Type - Fait Achat</Name>
+          <Source dwd:design-time-name="ce2c2e3d-1671-4b3c-bad9-86e3e9d00f76">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="f5155734-eb3a-413d-ad3d-1699aed759eb">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Variance_x0020_Type</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="d6b36263-1ef4-4583-8659-a734f3d4051c">
+          <ID>Purchase Amount  Actual - Fait Achat</ID>
+          <Name>Purchase Amount  Actual - Fait Achat</Name>
+          <Source dwd:design-time-name="be258537-400d-4fe7-9a1b-0292e2170fcb">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="5f17ebd0-c89e-497a-ab56-0f641b4882e5">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Purchase_x0020_Amount_x0020__x0028_Actual_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="747bf4cb-1bad-4ce4-8aa5-8c0ceca45523">
+          <ID>Sales Amount  Expected - Fait Achat</ID>
+          <Name>Sales Amount  Expected - Fait Achat</Name>
+          <Source dwd:design-time-name="1c4f98c5-a10f-489f-8860-2a28544893be">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="9a574a06-e25b-44c8-99ea-73f4c1efdb94">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Sales_x0020_Amount_x0020__x0028_Expected_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="0f613c09-fbdf-4836-992f-fce8673650db">
+          <ID>Purchase Amount  Expected - Fait Achat</ID>
+          <Name>Purchase Amount  Expected - Fait Achat</Name>
+          <Source dwd:design-time-name="f5a17218-1111-4924-b0d6-8ffe32b4821d">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="b8afa720-4bec-4041-9634-473fe647cc13">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Purchase_x0020_Amount_x0020__x0028_Expected_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="8d8fa4ff-d97b-46eb-b629-59f5b371fbe5">
+          <ID>Cost Amount  Expected - Fait Achat</ID>
+          <Name>Cost Amount  Expected - Fait Achat</Name>
+          <Source dwd:design-time-name="2084bf96-b656-4cd8-9cc2-445316fd25ce">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="28fe6c12-53dd-4fea-b350-8d09eea386af">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Cost_x0020_Amount_x0020__x0028_Expected_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="2229a9d9-32e1-4865-8a98-9825ff1812fa">
+          <ID>Cost Amount  Expected ACY - Fait Achat</ID>
+          <Name>Cost Amount  Expected ACY - Fait Achat</Name>
+          <Source dwd:design-time-name="8ddcccf9-7423-447c-ae68-c73f9ed7bc33">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="8e90de08-ee8a-4e68-a6b0-d7ca3fe5e7e6">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Cost_x0020_Amount_x0020__x0028_Expected_x0029__x0020__x0028_ACY_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="f00e034c-291a-44a8-b165-983e7cafb1fc">
+          <ID>Cost Amount  Non- Invtbl_ - Fait Achat</ID>
+          <Name>Cost Amount  Non- Invtbl_ - Fait Achat</Name>
+          <Source dwd:design-time-name="a6633040-63a6-4e13-97f9-8b4243b066f5">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="649d0b51-65fa-4763-96b2-be70223f353c">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Cost_x0020_Amount_x0020__x0028_Non-Invtbl__x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="cca57838-589c-40dd-880b-4c4f896166d2">
+          <ID>Cost Amount  Non- Invtbl_ACY - Fait Achat</ID>
+          <Name>Cost Amount  Non- Invtbl_ACY - Fait Achat</Name>
+          <Source dwd:design-time-name="cd4b59c9-396a-4183-bafb-3db1eee999ae">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="5decdaf2-8f8d-4881-86a7-bfcd47847029">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Cost_x0020_Amount_x0020__x0028_Non-Invtbl__x0029__x0028_ACY_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="cbf970e0-28c4-4d77-8846-8e64aeab9d31">
+          <ID>Expected Cost Posted To G L - Fait Achat</ID>
+          <Name>Expected Cost Posted To G L - Fait Achat</Name>
+          <Source dwd:design-time-name="067908b6-d57f-40b5-9ebc-ccea963c08a0">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="2936cf04-aa7c-493b-ab0a-a0c837aed3f3">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Expected_x0020_Cost_x0020_Posted_x0020_to_x0020_G_L</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="2cc1ca48-e5f3-4127-a345-615d8ef24d4e">
+          <ID>Exp_ Cost Posted To G L ACY - Fait Achat</ID>
+          <Name>Exp_ Cost Posted To G L ACY - Fait Achat</Name>
+          <Source dwd:design-time-name="00f87687-2a3d-449c-930d-db02f4e67356">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="46554c7c-ba1d-4d92-a5dc-3071b318832c">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Exp__x0020_Cost_x0020_Posted_x0020_to_x0020_G_L_x0020__x0028_ACY_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="b5237e7e-d165-4baa-8f4e-df061ad07520">
+          <ID>Dimension Set ID - Fait Achat</ID>
+          <Name>Dimension Set ID - Fait Achat</Name>
+          <Source dwd:design-time-name="7b5fb516-de6d-4a8f-be33-995f6fc32dc4">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="e4c8eac7-c55c-46d8-a3d0-512497f5e9df">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Dimension_x0020_Set_x0020_ID</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="9a6e135e-9828-47e8-9a55-afa851b3c044">
+          <ID>Job Ledger Entry No - Fait Achat</ID>
+          <Name>Job Ledger Entry No - Fait Achat</Name>
+          <Source dwd:design-time-name="16dc8d4e-2ed4-4de3-8f10-f2df389a3556">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="91726ad5-9431-4e27-9f87-9cd9037e3052">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Job_x0020_Ledger_x0020_Entry_x0020_No_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="a4b7a0fc-5cd3-4e24-b6b1-1102bd8a5978">
+          <ID>Adjustment - Fait Achat</ID>
+          <Name>Adjustment - Fait Achat</Name>
+          <Source dwd:design-time-name="ea03709e-4a2a-47b2-a793-1fd6d2153ec3">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="ce3f0320-4ac7-460b-8058-302e1e6ffd4a">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Adjustment</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="bb2b7e60-a513-460b-af4b-22022e45e2ed">
+          <ID>Average Cost Exception - Fait Achat</ID>
+          <Name>Average Cost Exception - Fait Achat</Name>
+          <Source dwd:design-time-name="3e5895ac-b3ce-4d94-b018-b62fbfff9c90">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="210e2394-74d5-43ee-9306-053e287584f6">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Average_x0020_Cost_x0020_Exception</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="9d390fd2-28a4-4876-9eeb-7639a4c47049">
+          <ID>Capacity Ledger Entry No - Fait Achat</ID>
+          <Name>Capacity Ledger Entry No - Fait Achat</Name>
+          <Source dwd:design-time-name="04af9598-700c-40f9-a4f4-d4ec6e23a275">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="818cbe91-5aff-4398-a704-f8d643c891a7">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Capacity_x0020_Ledger_x0020_Entry_x0020_No_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="7781d460-1b45-4285-86bc-46134f443f1a">
+          <ID>Production Type - Fait Achat</ID>
+          <Name>Production Type - Fait Achat</Name>
+          <Source dwd:design-time-name="568e286b-c96e-4af0-99c0-3ef937504c43">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="cca3aea0-9d6c-43b1-9589-790f3019cc0d">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Production_x0020_Type</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="05e5f241-8505-41ba-b8f5-82a7781966b8">
+          <ID>Quantity</ID>
+          <Name>Quantity</Name>
+          <Source dwd:design-time-name="c114b22f-bbba-4f8b-8e4e-a6c174ac9873">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="85bb95ff-0bd4-45ce-a023-27ffac86bd41">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Quantity</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="d8f812a2-5718-46ce-bc82-2fee81267c96">
+          <ID>Fait Achat Nombre</ID>
+          <Name>Fait Achat Nombre</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="b98a3175-e7b8-4f5c-b339-35ea6697f984">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="ea038740-6226-40bb-877d-412edbbb3273">
+              <TableID>dbo_fait_achat</TableID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="1f8c1985-84df-4eed-9dd3-2df3713fbb35">
+          <ID>Sales Amount  Actual</ID>
+          <Name>Sales Amount  Actual</Name>
+          <Source dwd:design-time-name="efd8f5d7-0e71-42aa-8edc-2ce098af9e2e">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="c26d68c4-e332-41ce-afbb-f00659b7066f">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Sales_x0020_Amount_x0020__x0028_Actual_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="970ba679-847b-43e4-bb4c-c7a5cf9bdf56">
+          <ID>Item Ledger Entry Quantity</ID>
+          <Name>Item Ledger Entry Quantity</Name>
+          <Source dwd:design-time-name="34000abc-24d3-4f24-b424-e17b414166d5">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="5913197b-bfae-48a6-9a6b-66d530f28169">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Item_x0020_Ledger_x0020_Entry_x0020_Quantity</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="e39adfa5-e3ce-4eeb-9d89-4508ab2de8f9">
+          <ID>Sales Amount  Actual - Fait Achat 1</ID>
+          <Name>Purchase Amount</Name>
+          <Source dwd:design-time-name="812d29cc-40b3-4afc-82fe-8afb4edf3fc1">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="92bff64c-1dbe-490f-b81d-1f1a7016521e">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Sales_x0020_Amount_x0020__x0028_Actual_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="206e7c87-0059-4924-a31a-1911d9155983">
+          <ID>Cost Amount  Actual</ID>
+          <Name>Purchase Cost</Name>
+          <Source dwd:design-time-name="f1b7c004-7ad6-4d62-b143-daf845d338d8">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="1eefe1e4-9745-45e2-b1e8-ae5142877bc0">
+              <TableID>dbo_fait_achat</TableID>
+              <ColumnID>Cost_x0020_Amount_x0020__x0028_Actual_x0029_</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="fe55d1f6-16ad-46b8-b0e8-e22224eabfc3">
+          <CubeDimensionID>Dim_Item Ledgure Entry</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="88f436cf-238f-415a-909f-cdfd459a7346">
+              <AttributeID>Pk Itemledgure</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="5c34255d-cdd6-4324-8793-c0ddd71bb832">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="5adebb26-80d3-46ff-8863-053d44b04345">
+                    <TableID>dbo_fait_achat</TableID>
+                    <ColumnID>pk_itemledgure</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="b6510f1e-c746-45a0-babf-35ccdf0f810a">
+          <CubeDimensionID>Dim_Date</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="a2afa7d3-cf3a-44d6-a958-3d5b0d87062c">
+              <AttributeID>Pk Date</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="efa373c9-4fda-43b9-bf7f-455182bf01f9">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="8c3306b3-f23b-4ec1-8c0e-4340c52b9759">
+                    <TableID>dbo_fait_achat</TableID>
+                    <ColumnID>pk_date</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="5c7dc582-17d1-4adc-8547-2614912bb5a2">
+          <CubeDimensionID>Dim_Value Entry</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="db0f4e7d-2d25-4ae0-950e-3825ccd2e65b">
+              <AttributeID>Pk Valuentry</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="44935d17-7405-46ee-8336-5e6bcbd6037e">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="bf60d841-7de3-48f5-9dda-1f66c8d220a6">
+                    <TableID>dbo_fait_achat</TableID>
+                    <ColumnID>pk_valuentry</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="6b4acd6f-a033-408d-a77a-176ac26b416f">
+          <CubeDimensionID>Dim_Item</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="cdf15405-acd6-4455-bd4e-61e912819853">
+              <AttributeID>Pk Item</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="22d04122-4f44-4519-86f5-704f00382d0d">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="f6b8842a-d954-4b65-8481-eccd07b9063d">
+                    <TableID>dbo_fait_achat</TableID>
+                    <ColumnID>pk_item</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="3cba8e3d-a470-47c9-8e48-8bf9b937a434">
+          <CubeDimensionID>Dim_Item Category</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="84943802-dfde-4879-a078-0065f42ae854">
+              <AttributeID>Pk Item Cat</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="40dc3121-2cd3-44e4-b3f3-bf55e338389c">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="d5a1ea30-88ed-4a08-8b5a-bf97b9291eeb">
+                    <TableID>dbo_fait_achat</TableID>
+                    <ColumnID>pk_itemCat</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="96346449-f5dd-452d-ad00-93428158d1c4">
+          <CubeDimensionID>Dim_Vendor</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="297293bf-252a-4986-8ffc-e4d220976205">
+              <AttributeID>Pk Vendor</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="afcfc65f-06ae-466f-8724-6179bca950cc">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="f1075cb7-bcac-470b-8752-86ded0278c38">
+                    <TableID>dbo_fait_achat</TableID>
+                    <ColumnID>pk_vendor</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="73d18928-17cb-45e8-a38a-88c8c499c415">
+          <CubeDimensionID>Dim_Location</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="a4233dce-580c-4738-b233-e0bc21e61f05">
+              <AttributeID>Pk Location</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="747a514c-25b7-4ae7-9c2d-a04465e60334">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="45588eb9-a5a2-4329-a055-077a7959ec8a">
+                    <TableID>dbo_fait_achat</TableID>
+                    <ColumnID>pk_location</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="fdbb21dd-2db5-414a-af92-4f1040fd8c6f">
+    <DataSourceViewID>DW</DataSourceViewID>
+  </Source>
+</Cube>
